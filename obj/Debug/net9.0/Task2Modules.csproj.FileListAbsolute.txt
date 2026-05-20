@@ -1,0 +1,14 @@
+C:\Users\avikt\practika\Task2Modules\bin\Debug\net9.0\Task2Modules.exe
+C:\Users\avikt\practika\Task2Modules\bin\Debug\net9.0\Task2Modules.deps.json
+C:\Users\avikt\practika\Task2Modules\bin\Debug\net9.0\Task2Modules.runtimeconfig.json
+C:\Users\avikt\practika\Task2Modules\bin\Debug\net9.0\Task2Modules.dll
+C:\Users\avikt\practika\Task2Modules\bin\Debug\net9.0\Task2Modules.pdb
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.AssemblyInfoInputs.cache
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.AssemblyInfo.cs
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.csproj.CoreCompileInputs.cache
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.dll
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\refint\Task2Modules.dll
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.pdb
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\Task2Modules.genruntimeconfig.cache
+C:\Users\avikt\practika\Task2Modules\obj\Debug\net9.0\ref\Task2Modules.dll
